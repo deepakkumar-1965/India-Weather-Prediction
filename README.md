@@ -73,10 +73,12 @@ pip install -r requirements.txt
 
 ### 4. Run the Application
 ```bash
+
 streamlit run app.py
 ```
 
 The application will open in your browser.
+<img width="860" height="705" alt="Screenshot 2026-12-06 191318" src="https://github.com/user-attachments/assets/8db5679c-bc5a-4390-a8e9-d08f2f454d62" />
 
 ## Prediction Output
 The application displays:
@@ -84,6 +86,7 @@ The application displays:
 - Weather input details.
 - Rain prediction for tomorrow.
 - Prediction probability.
+<img width="928" height="541" alt="Screenshot 2026-12-06 191350" src="https://github.com/user-attachments/assets/63760475-c885-468b-a4d1-af1e8f96d6e8" />
 
 ## Conclusion
 This project demonstrates how Machine Learning can be used to analyze historical weather data and predict rainfall. The Streamlit dashboard makes the results easy to understand.
